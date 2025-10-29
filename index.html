@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduLoan Platform</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <div class="logo"><i data-lucide="home"></i></div>
+      <span>EduLoan</span>
+    </div>
+    <div class="user">
+      <span>Hello, Student</span>
+      <div class="avatar"></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Steps Wrapper -->
+    <div id="steps"></div>
+
+    <!-- Step 0: Eligibility -->
+    <section id="step-0" class="step active">
+      <div class="hero">
+        <h1>Your Dream Education is Just a Click Away</h1>
+        <p>Quick approval, transparent process, and competitive rates</p>
+        <div class="hero-features">
+          <span><i data-lucide="zap"></i> Fast Processing</span>
+          <span><i data-lucide="shield"></i> Secure & Trusted</span>
+          <span><i data-lucide="trending-up"></i> Best Rates</span>
+        </div>
+      </div>
+
+      <form id="eligibilityForm" class="card">
+        <h2>Check Your Eligibility</h2>
+        <label>Course Name</label>
+        <input type="text" id="course" required placeholder="e.g. MBA" />
+        <label>Institution Name</label>
+        <input type="text" id="institution" required placeholder="e.g. IIT Delhi" />
+        <label>Loan Amount (₹)</label>
+        <input type="number" id="amount" required placeholder="e.g. 500000" />
+        <label>Annual Family Income (₹)</label>
+        <input type="number" id="income" required placeholder="e.g. 800000" />
+        <button type="submit">Check Eligibility</button>
+      </form>
+    </section>
+
+    <!-- Step 1: Document Upload -->
+    <section id="step-1" class="step">
+      <div class="card">
+        <h2>Upload Documents</h2>
+        <p>Please upload the following documents:</p>
+        <div class="doc-grid">
+          <div class="doc" data-doc="aadhaar"><i data-lucide="upload"></i> Aadhaar Card</div>
+          <div class="doc" data-doc="pan"><i data-lucide="upload"></i> PAN Card</div>
+          <div class="doc" data-doc="admission"><i data-lucide="upload"></i> Admission Letter</div>
+          <div class="doc" data-doc="transcripts"><i data-lucide="upload"></i> Academic Transcripts</div>
+        </div>
+        <button id="toKYC" disabled>Continue to KYC</button>
+      </div>
+    </section>
+
+    <!-- Step 2: KYC Verification -->
+    <section id="step-2" class="step">
+      <div class="card text-center">
+        <i data-lucide="shield" class="big-icon"></i>
+        <h2>KYC Verification</h2>
+        <p>We'll verify your identity securely.</p>
+        <button id="startKYC">Start Verification</button>
+      </div>
+    </section>
+
+    <!-- Step 3: Loan Offer -->
+    <section id="step-3" class="step">
+      <div class="card text-center" id="loanOffer"></div>
+    </section>
+
+    <!-- Step 4: E-Sign -->
+    <section id="step-4" class="step">
+      <div class="card text-center">
+        <i data-lucide="file-text" class="big-icon"></i>
+        <h2>Digital Signature</h2>
+        <p>Review and sign the agreement.</p>
+        <button id="signDoc">Sign Document</button>
+      </div>
+    </section>
+
+    <!-- Success Screen -->
+    <section id="success" class="step">
+      <div class="card text-center">
+        <i data-lucide="check-circle" class="success-icon"></i>
+        <h2>Loan Approved!</h2>
+        <p>Your funds will be disbursed within 24–48 hours.</p>
+        <button>Download Agreement</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <script>lucide.createIcons();</script>
+</body>
+</html>
