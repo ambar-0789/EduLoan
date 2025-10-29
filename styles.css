@@ -1,0 +1,125 @@
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  background: linear-gradient(to bottom right, #eef3ff, #f8f5ff);
+}
+.header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #3b82f6;
+}
+.logo {
+  background: linear-gradient(to right, #2563eb, #6366f1);
+  color: white;
+  padding: 6px;
+  border-radius: 10px;
+}
+.user {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.avatar {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(to right, #2563eb, #6366f1);
+  border-radius: 50%;
+}
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+.step { display: none; }
+.step.active { display: block; }
+
+.hero {
+  background: linear-gradient(to right, #2563eb, #6366f1);
+  color: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  margin-bottom: 2rem;
+}
+.hero-features span {
+  margin-right: 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.card {
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+.card h2 { margin-top: 0; }
+label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 500;
+}
+input {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  margin-top: 0.3rem;
+}
+button {
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  color: white;
+  font-weight: bold;
+  background: linear-gradient(to right, #2563eb, #6366f1);
+  cursor: pointer;
+}
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.doc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+.doc {
+  border: 2px dashed #bbb;
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.doc.uploaded {
+  background: #ecfdf5;
+  border-color: #10b981;
+}
+.big-icon {
+  width: 60px;
+  height: 60px;
+  color: #2563eb;
+  margin-bottom: 1rem;
+}
+.success-icon {
+  width: 80px;
+  height: 80px;
+  color: #10b981;
+}
+.text-center {
+  text-align: center;
+}
